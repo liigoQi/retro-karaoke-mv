@@ -1,0 +1,4 @@
+interface:
+  display_name: "复古卡拉 OK MV 截图"
+  short_description: "让照片与歌词直接生成 VHS 时代的复古卡拉 OK 画面"
+  default_prompt: "使用 $retro-karaoke-mv，把这张照片和这句歌词直接生成一张复古卡拉 OK MV 截图，不要后期加字。"
